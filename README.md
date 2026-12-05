@@ -144,10 +144,8 @@ Your privacy is fundamental:
 
 ## ⚠️ Disclaimer
 
-**MKR Music** is an independent open-source project developed solely by **Mohammad Kaif Raja**.
 - MKR Music is **not affiliated with, endorsed by, sponsored by, or funded by Google LLC, YouTube, Spotify, or any of their subsidiaries**.
 - All music content, audio streams, logos, artist names, and trademarks belong to their respective copyright owners.
-- MKR Music is distributed under the [GNU General Public License v3.0](LICENSE).
 
 ---
 
