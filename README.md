@@ -52,6 +52,11 @@ Install the Universal APK over your existing compatible installation to keep you
 
 ## 📱 Screenshots Showcase
 
+<details>
+<summary><b>Click to expand Screenshots Showcase</b></summary>
+
+<br>
+
 <table align="center" width="100%">
   <tr>
     <td align="center" width="50%">
@@ -85,6 +90,7 @@ Install the Universal APK over your existing compatible installation to keep you
   </tr>
 </table>
 
+</details>
 
 ---
 
